@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {"key": "360zy", "name": "360资源", "type": 1, "api": "https://www.360zy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1},
+    {"key": "guangsu", "name": "光速资源", "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1},
+    {"key": "bdzy", "name": "百度云资源", "type": 1, "api": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1},
+    {"key": "hhzy", "name": "豪华资源", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filter": 1}
+  ],
+  "lives": [
+    {
+      "name": "精选直播",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/Sheva0213/tvbox@main/live.m3u"
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
+  "ads": []
+}
